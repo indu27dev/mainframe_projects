@@ -151,6 +151,7 @@ The system must generate a daily transaction report.
 - Total Transactions Received
 - Successful Transactions
 - Rejected Transactions
+- Failed Transcations
 - Total Deposit Amount
 - Total Withdrawal Amount
 - Total Transfer Amount
